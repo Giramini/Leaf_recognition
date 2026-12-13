@@ -1,0 +1,9 @@
+numpy
+opencv-python
+matplotlib
+seaborn
+scipy
+scikit-image
+scikit-learn
+torch
+jupyter
