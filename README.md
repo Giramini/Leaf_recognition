@@ -46,5 +46,9 @@ pip install -r requirements.txt
 - Trần Minh Trí
 - Đinh Võ Công Danh
 
-## Reference
-- [Leaf classification project by Le Thi Ngoc Trang](https://github.com/Le-Thi-Ngoc-Trang-1209)
+## References
+- A. Kadir, L. E. Nugroho, A. Susanto, P. I. Santosa. "Leaf Classification Using Shape, Color, and Texture Features." *International Journal of Computer Trends and Technology*, pp. 225-230, 2011.
+- Le Thi Ngoc Trang. [Leaf Classification Project](https://github.com/Le-Thi-Ngoc-Trang-1209/Leaf_classification). GitHub, 2024.
+- M.-K. Hu. "Visual Pattern Recognition by Moment Invariants." *IRE Transactions on Information Theory*, 8(2), pp. 179-187, 1962.
+
+The full reference list is in the project reports in this repository: [Ver1](Ver1%28NDM%29/Nhom18_BaoCaoCuoiKy_NDM.pdf), [Ver2](Ver2%28PTXLA%29/Nhom17_BaoCaoCuoiKy_Report_PT%26XLA.pdf).
